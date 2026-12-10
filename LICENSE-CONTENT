@@ -9,8 +9,9 @@ in LICENSING.md, namely:
 - `data/` — `data/catalog.json`, the `data/catalog/` shards,
   `data/noah-knowledge.md`, `data/sources.json` and
   `data/dedupe-matrix.json`,
-- the original written documentation in this repository (including
-  CONTRACT, DEPLOY and README material), except anything excluded below.
+
+No other material in this repository is granted under CC BY 4.0, and
+anything excluded below is excluded in any case.
 
 EXCLUSIONS — the following are NOT licensed under CC BY 4.0 (see LICENSING.md
 for the full statement, which controls):

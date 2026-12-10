@@ -7,28 +7,30 @@ wins over both grants.
 
 ## Code — MIT
 
-The source code in this repository is licensed under the **MIT License**
+The following source code in this repository is licensed under the **MIT License**
 (see [`LICENSE`](LICENSE)):
 
 - the root HTML pages,
 - `js/` (app, adaptive, hero, noah and palette JavaScript),
-- `css/` (including `css/il.css`),
+- `css/il.css`,
 - `worker.js`,
 - `scripts/`,
-- `course_generative_packing.py` and the other source-code files in this
-  repository, except anything excluded below.
+- `course_generative_packing.py`,
+
+except anything excluded below.
 
 ## Educational content — CC BY 4.0
 
-The original learning content in this repository is licensed under the
+The following original learning content in this repository is licensed under the
 **Creative Commons Attribution 4.0 International** license (see
 [`LICENSE-CONTENT`](LICENSE-CONTENT)):
 
 - `data/` — `data/catalog.json`, the `data/catalog/` shards,
   `data/noah-knowledge.md`, `data/sources.json` and
   `data/dedupe-matrix.json`,
-- the original written documentation in this repository (including
-  CONTRACT, DEPLOY and README material), except anything excluded below.
+
+No other material in this repository is granted under CC BY 4.0, and
+anything excluded below is excluded in any case.
 
 ### Attribution
 
