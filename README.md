@@ -1,6 +1,6 @@
 # Interstitium Labs Learning University
 
-The static, self-paced learning platform of [Interstitium Labs](https://interstitiumlabs.dev), deployed at **[learn.interstitiumlabs.dev](https://learn.interstitiumlabs.dev)**.
+The static, self-paced learning platform of [Interstitium Labs](https://interstitiumlabs.dev), deployed at **[learn.interstitiumlabs.dev](https://learn.interstitiumlabs.dev)**. Interstitium Labs is free learning — **685 programs · 37 courses · 722 total**, no paywall and no paid tier, tutored by **Noah AI & Genesis AI**.
 
 No build step and no server: plain HTML/CSS/JS served as Cloudflare Workers Assets, with a small Worker (`worker.js`) in front. Learning is adaptive and local-first — progress and mastery live in the learner's browser (localStorage), and the Noah tutor is Socratic by design: wrong answers get Socratic tips, never an answer dump first.
 
@@ -30,7 +30,7 @@ The catalog is data-driven (`data/catalog/` shards + `data/catalog.json`, with `
 | `learn.html?id=<path-id>` | The adaptive sitting (Place → Fringe → Gate → Deepen) |
 | `assess.html` | Assessment center: timed simulations (`?a=<id>`) |
 | `courses.html` | My Enrolled Courses: import a study history, dedupe, track |
-| `enroll.html` | Tiers and enrollment |
+| `enroll.html` | Enrollment (free — no paid tiers) |
 | `honesty.html` | Transparency ledger: what is real, what is offline, what is coming — dated |
 | `about.html` | Founder, "Student Zero", and the method |
 
@@ -72,3 +72,5 @@ Deploy is a Wrangler publish of the repository root as Workers Assets (worker na
 ## License
 
 Copyright (c) 2026 Enmanuel D. Mejia / Interstitium Labs. All rights reserved — see [LICENSE](LICENSE).
+
+Sister project, kept separate: [Interstitium Advisory](https://interstitiumadvisory.com) — principal-led consulting.
